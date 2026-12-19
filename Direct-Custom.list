@@ -14,6 +14,7 @@ DOMAIN-SUFFIX,online-metrix.net
 DOMAIN-SUFFIX,zimperium.com
 DOMAIN-SUFFIX,c-hsbc.lytics.io
 DOMAIN-SUFFIX,eum-appdynamics.com
+DOMAIN,cdnhsbcrhostorage.azureedge.net
 
 # —— 其他可直连银行（ZA Bank / 华美 Velo） ——
 DOMAIN-SUFFIX,za.group
@@ -46,3 +47,5 @@ DOMAIN-SUFFIX,nio.cn
 DOMAIN-SUFFIX,doubao.com
 DOMAIN-SUFFIX,openspeech.bytedance.com
 DOMAIN-SUFFIX,ozon.ru
+DOMAIN-SUFFIX,alibaba-inc.com
+DOMAIN-SUFFIX,jddebug.com
