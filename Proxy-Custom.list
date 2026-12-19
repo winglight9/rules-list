@@ -1,0 +1,37 @@
+# ============================================================
+# 个人通用海外代理补充规则集（Surge / Mihomo 通用 classical 格式）
+# 建议策略：🚀 节点选择
+# 维护说明：
+# - 已剥离原富途区块中误伤国内的腾讯云通用 NTP / TRTC / IM 域名
+# - 已剔除 ProxyGFWlist / HK_Broker 中已重复覆盖的条目（如 schwab.* / discord.* / linux.do）
+# - 新增 Apple TV+ 代理特例，避免被 Apple.list 直连遮蔽
+# ============================================================
+
+# —— Apple TV+ 代理特例（需排在 Apple.list 之前） ——
+DOMAIN,tv.apple.com
+DOMAIN,np-edge.itunes.apple.com
+DOMAIN,play-edge.itunes.apple.com
+
+# —— 港美券商补充 ——
+DOMAIN-SUFFIX,schwabapi.com
+DOMAIN-SUFFIX,schwabplan.com
+DOMAIN-KEYWORD,futu
+DOMAIN-KEYWORD,moomoo
+DOMAIN-KEYWORD,bbae
+
+# —— 通用海外工具、社区、硬件与游戏 ——
+DOMAIN-SUFFIX,bambulab.com
+DOMAIN-SUFFIX,immersivetranslate.com
+DOMAIN-SUFFIX,railway.app
+DOMAIN-SUFFIX,bitkeep.vip
+DOMAIN-SUFFIX,tokenpkcket.pro
+DOMAIN-SUFFIX,day.app
+DOMAIN-SUFFIX,giffgaff.com
+DOMAIN-SUFFIX,opendoor.cn
+DOMAIN-SUFFIX,discordcdn.com
+DOMAIN-SUFFIX,clubhouse.pubnubapi.com
+DOMAIN-SUFFIX,production-clubhouse-replay-audio.s3.amazonaws.com
+DOMAIN-SUFFIX,clashroyale.com
+DOMAIN-SUFFIX,clashroyaleapp.com
+DOMAIN-SUFFIX,supercell.com
+DOMAIN-SUFFIX,supercell.net

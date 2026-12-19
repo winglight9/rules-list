@@ -1,0 +1,37 @@
+# ============================================================
+# 商业隐私埋点与行为追踪拦截规则集（Surge / Mihomo 通用）
+# 建议策略：Surge -> 🛡️ 广告过滤 / Mihomo -> 🔒 隐私防护
+# ============================================================
+
+# —— 第三方设备指纹与广告监测 ——
+DOMAIN-SUFFIX,shuzilm.cn
+DOMAIN-SUFFIX,miaozhen.com
+DOMAIN-SUFFIX,admaster.com
+DOMAIN-SUFFIX,gridsumdissector.com
+DOMAIN-SUFFIX,cr-nielsen.com
+DOMAIN-SUFFIX,imrworldwide.com
+DOMAIN-SUFFIX,rtbasia.com
+DOMAIN-SUFFIX,udbac.com
+
+# —— 字节系穿山甲与日志上报 ——
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
+DOMAIN-SUFFIX,extlog.snssdk.com
+DOMAIN-SUFFIX,log.snssdk.com
+DOMAIN-SUFFIX,toblog.ctobsnssdk.com
+DOMAIN-SUFFIX,tobapplog.ctobsnssdk.com
+
+# —— 腾讯 / 阿里 / 小红书 / B站 / 美团 / 拼多多埋点 ——
+DOMAIN-SUFFIX,btrace.qq.com
+DOMAIN-SUFFIX,oth.eve.mdt.qq.com
+DOMAIN-SUFFIX,otheve.beacon.qq.com
+DOMAIN-SUFFIX,adash.m.taobao.com
+DOMAIN-SUFFIX,adashx.m.taobao.com
+DOMAIN-SUFFIX,adashxgc.ut.taobao.com
+DOMAIN-SUFFIX,h-adashx.ut.taobao.com
+DOMAIN-SUFFIX,log.mmstat.com
+DOMAIN-SUFFIX,spider-tracker.xiaohongshu.com
+DOMAIN-SUFFIX,data.bilibili.com
+DOMAIN-SUFFIX,analytics.meituan.net
+DOMAIN-SUFFIX,dreport.meituan.net
+DOMAIN-SUFFIX,t-dsp.pinduoduo.com

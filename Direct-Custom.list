@@ -1,0 +1,48 @@
+# ============================================================
+# 个人通用直连规则集（Surge / Mihomo 通用 classical 格式）
+# 建议策略：DIRECT
+# 位置要求：排在 ProxyGFWlist.list 之前，防止 .hk / .us 等宽规则误杀银行与国内服务
+# 隐私红线：严禁写入个人自建域名、家庭内网段或本机进程路径
+# ============================================================
+
+# —— 汇丰银行（HSBC HK / Reward+ 及配套风控 SDK） ——
+DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN-SUFFIX,hsbc.com
+DOMAIN-SUFFIX,hsbc.com.cn
+DOMAIN-SUFFIX,vv1865.com
+DOMAIN-SUFFIX,online-metrix.net
+DOMAIN-SUFFIX,zimperium.com
+DOMAIN-SUFFIX,c-hsbc.lytics.io
+DOMAIN-SUFFIX,eum-appdynamics.com
+
+# —— 其他可直连银行（ZA Bank / 华美 Velo） ——
+DOMAIN-SUFFIX,za.group
+DOMAIN-SUFFIX,velobank.com
+DOMAIN,eastwestbank.sc.omtrdc.net
+
+# —— 微信小程序与腾讯系直连补丁 ——
+DOMAIN-SUFFIX,wxgateway.com
+DOMAIN-SUFFIX,tdnsv6.com
+DOMAIN-SUFFIX,ytoskyhub.net
+DOMAIN-SUFFIX,cotticoffee.com
+DOMAIN-SUFFIX,pddpic.com
+DOMAIN-SUFFIX,gumingnc.com
+DOMAIN-SUFFIX,iguming.net
+DOMAIN-SUFFIX,pingan.com
+DOMAIN-SUFFIX,4008000000.com
+DOMAIN-SUFFIX,bestwehotel.com
+DOMAIN-SUFFIX,gzhc365.com
+DOMAIN-SUFFIX,haici.com
+DOMAIN-SUFFIX,wuxipark.com
+DOMAIN-SUFFIX,happyspeakenglish.com
+DOMAIN-SUFFIX,linkbroad.com
+DOMAIN-SUFFIX,shujupie.com
+DOMAIN-SUFFIX,tc.qq.com
+IP-CIDR,43.160.0.0/14,no-resolve
+
+# —— 国内常用服务直连补丁 ——
+DOMAIN-SUFFIX,nio.com
+DOMAIN-SUFFIX,nio.cn
+DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,openspeech.bytedance.com
+DOMAIN-SUFFIX,ozon.ru

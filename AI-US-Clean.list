@@ -1,0 +1,74 @@
+# ============================================================
+# AI 与高风控账号美西纯净出口规则集（Surge / Mihomo 通用）
+# 建议策略：固定纯净美西节点（如 BHW-AnyTLS）
+# 维护说明：
+# - 仅收录上游 OpenAI/Gemini/Copilot/Claude 规则集未覆盖、或需覆写 GFWList/GoogleCN 的条目
+# - 已剔除与上游重复的 stripe.com / sentry.io / intercom.io / claude.ai / anthropic.com 等
+# ============================================================
+
+# —— Claude / Anthropic / MCP 补充 ——
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,modelcontextprotocol.io
+DOMAIN-KEYWORD,anthropic
+DOMAIN-KEYWORD,claude
+DOMAIN-KEYWORD,modelcontextprotocol
+IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR6,2607:6bc0::/48,no-resolve
+IP-CIDR6,2607:6bc0:11::/48,no-resolve
+
+# —— OpenAI / Sora / Grok / Perplexity / Meta AI / Cursor / JetBrains ——
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,hatch.one
+DOMAIN-SUFFIX,customer.prod.willow606.com
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,grazie.ai
+DOMAIN-SUFFIX,grazie.aws.intellij.net
+DOMAIN-SUFFIX,jetbrains.ai
+DOMAIN-SUFFIX,ai.azure.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN,aistudio.google.com
+DOMAIN,notebooklm.google.com
+DOMAIN,api.githubcopilot.com
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,api.groq.com
+DOMAIN,console.groq.com
+DOMAIN,api.together.xyz
+
+# —— 支付、身份核验与人机校验（需与 AI 同出口地区） ——
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,stripecdn.com
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,siftscience.com
+DOMAIN-SUFFIX,datadoghq.com
+DOMAIN-SUFFIX,growthbook.io
+DOMAIN-SUFFIX,usefathom.com
+DOMAIN-KEYWORD,browser-intake
+
+# —— Google 账号、支付与 Google Health（原 Fitbit） ——
+DOMAIN,accounts.google.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN,payments.google.com
+DOMAIN,pay.google.com
+DOMAIN-SUFFIX,fitbit.com
+DOMAIN-SUFFIX,fitbit.net
+DOMAIN,feedback-pa.googleapis.com
+DOMAIN,oauthaccountmanager.googleapis.com
+DOMAIN,notifications-pa.googleapis.com
+DOMAIN,fitbitvestibuleshim-pa.googleapis.com

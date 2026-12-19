@@ -1,0 +1,20 @@
+# ============================================================
+# 个人精准拦截规则集（Surge / Mihomo 通用 classical 格式）
+# 建议策略：REJECT
+# ============================================================
+
+# —— Kindle 固件自动更新拦截 ——
+DOMAIN-KEYWORD,firmwarereleasenotes
+DOMAIN-KEYWORD,update_kindle
+DOMAIN-KEYWORD,kindle-firmware
+DOMAIN-KEYWORD,kindle_firmware
+
+# —— 哔哩哔哩 PCDN 节点拦截 ——
+DOMAIN-SUFFIX,mcdn.bilivideo.cn
+DOMAIN-SUFFIX,mcdn.bilivideo.com
+DOMAIN-WILDCARD,*pcdn*.biliapi.net
+
+# —— 其他垃圾/异常上报拦截 ——
+DOMAIN,dm.wo.com.cn
+DOMAIN-SUFFIX,szbdyd.com
+DOMAIN-SUFFIX,mountaintoys.cn
