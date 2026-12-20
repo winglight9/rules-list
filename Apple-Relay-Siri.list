@@ -29,3 +29,18 @@ DOMAIN-SUFFIX,mask-h2.icloud.com
 DOMAIN-SUFFIX,mask.icloud.com
 DOMAIN-SUFFIX,apps.mzstatic.com
 DOMAIN-KEYWORD,siri
+
+# —— Apple News（须排在 Apple.list 之前，固定走美西） ——
+DOMAIN-SUFFIX,apple.news
+DOMAIN,news-edge.apple.com
+DOMAIN,news-client.apple.com
+DOMAIN,news-client-search.apple.com
+DOMAIN,news-events.apple.com
+DOMAIN,news-assets.apple.com
+DOMAIN,news-sports-events.apple.com
+
+# —— Apple 天气数据（防止被 Apple.list / WeatherWidget 吃掉直连） ——
+DOMAIN,weather-data.apple.com
+DOMAIN,weatherkit.apple.com
+DOMAIN,weather-analytics-events.apple.com
+DOMAIN,weather-map.apple.com

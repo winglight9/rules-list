@@ -7,7 +7,7 @@
 | 文件名 | 建议策略 | 用途说明 |
 | :--- | :--- | :--- |
 | `AI-US-Clean.list` | 固定美西纯净节点 | Claude / MCP / Sora / Grok / Perplexity / Cursor / 支付风控 / Google Health 等 |
-| `Apple-Relay-Siri.list` | 固定美西纯净节点 | Apple Private Relay、Siri、Apple Intelligence（须排在 `Apple.list` 之前） |
+| `Apple-Relay-Siri.list` | 固定美西纯净节点 | Apple Private Relay、Siri、Apple Intelligence、Apple News 与海外天气（须排在 `Apple.list` 之前） |
 | `Apns.list` | 固定美西纯净节点 | Apple APNs 推送专属域名与官方网段（已移除宽泛 `akadns.net`） |
 | `Direct-Custom.list` | `DIRECT` | 汇丰全家桶（含 Reward+ 与风控 SDK）、ZA Bank、微信小程序补丁、国内直连补丁（须排在 `ProxyGFWlist` 之前） |
 | `Proxy-Custom.list` | `🚀 节点选择` | Apple TV+ 代理特例、港美券商补充、常用海外工具与游戏 |
