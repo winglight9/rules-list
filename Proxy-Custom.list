@@ -15,6 +15,14 @@ DOMAIN,play-edge.itunes.apple.com
 # —— 港美券商补充 ——
 DOMAIN-SUFFIX,schwabapi.com
 DOMAIN-SUFFIX,schwabplan.com
+DOMAIN-SUFFIX,schwabcdn.com
+DOMAIN-SUFFIX,schwabbank.com
+DOMAIN-SUFFIX,schwabinstitutional.com
+DOMAIN-SUFFIX,schwabmoneywise.com
+DOMAIN-SUFFIX,schwabassetmanagement.com
+DOMAIN-SUFFIX,schwabfunds.com
+DOMAIN-SUFFIX,schwabrt.com
+DOMAIN-SUFFIX,aboutschwab.com
 DOMAIN-KEYWORD,futu
 DOMAIN-KEYWORD,moomoo
 DOMAIN-KEYWORD,bbae
